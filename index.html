@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AT GAMES - Gamificação na Educação</title>
+    
+    <!-- Meta tags para SEO -->
+    <meta name="title" content="AT GAMES - Gamificação na Educação">
+    <meta name="description" content="Plataforma de jogos educativos desenvolvida por Alexandre Tolentino para transformar a educação através da gamificação">
+    <meta name="keywords" content="jogos educativos, gamificação, educação, tecnologia educacional, AT GAMES">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Portuguese">
+    <meta name="author" content="Alexandre Tolentino">
+    
+    <!-- Meta tags para redes sociais -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tolentinotecgames.com">
+    <meta property="og:title" content="AT GAMES - Gamificação na Educação">
+    <meta property="og:description" content="Plataforma de jogos educativos para transformar a educação através da gamificação">
+    <meta property="og:image" content="https://tolentinotecgames.com/share-image.jpg">
+    
+    <!-- Meta tags para Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tolentinotecgames.com">
+    <meta property="twitter:title" content="AT GAMES - Gamificação na Educação">
+    <meta property="twitter:description" content="Plataforma de jogos educativos para transformar a educação através da gamificação">
+    <meta property="twitter:image" content="https://tolentinotecgames.com/share-image.jpg">
+    
+    <link rel="canonical" href="https://tolentinotecgames.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="tectec.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+    </div>
+    <div class="overlay"></div>
+    
+    <div class="background-logo"></div>
+    
+    <header>
+        <nav class="menu">
+            <div class="logo">
+                <span>AT GAMES</span>
+            </div>
+            <!-- Botão do menu hamburguer -->
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aprendizagem-tecnologia.html">APRENDIZAGEM & TECNOLOGIA</a></li>
+                <li><a href="bases-cientificas.html">BASES CIENTÍFICAS</a></li>
+                <li><a href="boas-praticas.html">BOAS PRÁTICAS</a></li>
+                <li><a href="https://sites.google.com/seduc.to.gov.br/curriculo-linguagens/início/tecnologia-educacional/recursos-educacionais?authuser=0" target="_blank">RECURSOS TECNOLÓGICOS</a></li>
+                <li><a href="contact.html">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Seja Bem-Vindo(a)</h1>
+            <p>Transformando a Educação com Gamificação</p>
+            <a href="games.html" class="learn-more">Jogos Pedagógicos</a>
+        </section>
+    </main>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Fecha o menu ao clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

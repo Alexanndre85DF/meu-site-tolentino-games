@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boas Práticas - AT GAMES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="tectec.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+    </div>
+    <div class="overlay"></div>
+    
+    <div class="background-logo"></div>
+    
+    <header>
+        <nav class="menu">
+            <div class="logo">
+                <span>AT GAMES</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aprendizagem-tecnologia.html">APRENDIZAGEM & TECNOLOGIA</a></li>
+                <li><a href="bases-cientificas.html">BASES CIENTÍFICAS</a></li>
+                <li><a href="boas-praticas.html">BOAS PRÁTICAS</a></li>
+                <li><a href="https://sites.google.com/seduc.to.gov.br/curriculo-linguagens/início/tecnologia-educacional/recursos-educacionais?authuser=0" target="_blank">RECURSOS TECNOLÓGICOS</a></li>
+                <li><a href="contact.html">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="boas-praticas-container">
+        <section class="intro-section">
+            <h1>Boas Práticas tecnológicas na sala de aula da rede estadual do Tocantins</h1>
+            <div class="intro-text">
+                <p>A inovação pedagógica aliada à tecnologia tem transformado a maneira como o ensino é conduzido nas escolas. Professores comprometidos com a aprendizagem dos alunos têm implementado recursos digitais para tornar o processo educacional mais dinâmico, interativo e eficaz. Para valorizar essas iniciativas, surgiu a Coletânea de Boas Práticas Digitais, um projeto que reúne experiências bem-sucedidas de uso da tecnologia no ambiente escolar.</p>
+                
+                <p>Essa coletânea foi desenvolvida pelos acadêmicos Alexandre Tolentino e Edislei de Souza como parte das atividades da disciplina Gerenciamento de Projetos, ministrada pelos professores Dr. Gentil Veloso Barbosa e Dra. Suzana Gilioli, no curso de Mestrado Profissional em Governança e Transformação Digital da Universidade Federal do Tocantins (UFT).</p>
+                
+                <p>Os idealizadores do projeto atuam na Superintendência Regional de Educação de Gurupi - TO e possuem experiência direta com a implementação de tecnologia na educação:</p>
+                
+                <ul class="idealizadores">
+                    <li><strong>Alexandre Tolentino</strong>, Assessor de Currículo de Linguagens, mantém contato direto com professores, promovendo formações voltadas para metodologias ativas.</li>
+                    <li><strong>Edislei de Souza</strong>, do Núcleo Tecnológico Educacional, trabalha junto aos profissionais de TI das unidades escolares, responsável pela coleta das evidências das práticas inovadoras aplicadas nas escolas.</li>
+                </ul>
+                
+                <p>Com base nessas contribuições e utilizando a ferramenta Genially, ambos criaram uma cartilha digital interativa que documenta e compartilha essas boas práticas, permitindo que mais educadores conheçam e se inspirem com experiências bem-sucedidas na integração da tecnologia ao ensino.</p>
+            </div>
+            
+            <a href="https://view.genially.com/674f622b963c560acd71ff39/personal-branding-coletanea-interativa-de-boas-praticas-tecnologicas-na-educacao-basica" 
+               target="_blank" 
+               class="coletanea-button">
+                COLETÂNEA DE BOAS PRÁTICAS
+            </a>
+        </section>
+
+        <section class="practices-grid">
+            <!-- Aqui você pode adicionar cards ou seções com as boas práticas -->
+            <!-- Exemplo de estrutura para cada prática -->
+            <div class="practice-card">                
+                <div class="practice-details">                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Script para o menu mobile (se necessário)
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+        }
+    </script>
+</body>
+</html> 
